@@ -3,7 +3,7 @@ import SectionHeading from '@/components/ui/SectionHeading';
 
 export default function HowItWorks() {
   return (
-    <section id="how-it-works" className="bg-ink px-4 py-20 sm:px-8">
+    <section id="how-it-works" className="content-auto bg-ink px-4 py-20 sm:px-8">
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           eyebrow="Process"

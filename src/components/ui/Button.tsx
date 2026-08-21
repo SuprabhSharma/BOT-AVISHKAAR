@@ -22,13 +22,13 @@ export default function Button({ children, href, variant = 'primary', onClick, c
     const isExternal = href.startsWith('http');
     if (isExternal) {
       return (
-        <a href={href} className={base} target="_blank" rel="noreferrer">
+        <a href={href} className={base} target="_blank" rel="noreferrer" onClick={onClick}>
           {children}
         </a>
       );
     }
     return (
-      <Link to={href} className={base}>
+      <Link to={href} className={base} onClick={onClick}>
         {children}
       </Link>
     );

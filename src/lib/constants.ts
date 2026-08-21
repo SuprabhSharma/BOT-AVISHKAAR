@@ -6,8 +6,7 @@ export const SITE = {
 };
 
 export const NAV_LINKS = [
-  { label: 'Kits', href: '/kits' },
-  { label: 'How it Works', href: '/#how-it-works' },
+  { label: 'Home', href: '/' },
   { label: 'About', href: '/about' },
   { label: 'Contact', href: '/contact' },
 ];

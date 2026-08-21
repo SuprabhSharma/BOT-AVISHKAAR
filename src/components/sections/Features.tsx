@@ -3,7 +3,7 @@ import SectionHeading from '@/components/ui/SectionHeading';
 
 export default function Features() {
   return (
-    <section className="bg-paper px-4 py-20 sm:px-8">
+    <section className="content-auto bg-paper px-4 py-20 sm:px-8">
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           eyebrow="Why Bot Avishkaar"

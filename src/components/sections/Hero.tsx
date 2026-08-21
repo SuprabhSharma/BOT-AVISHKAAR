@@ -24,7 +24,7 @@ export default function Hero() {
           stroke="#FFD166"
           strokeWidth="2"
           strokeDasharray="6 6"
-          className="animate-trace"
+          className="motion-safe:animate-trace"
           opacity="0.6"
         />
         {[
@@ -34,7 +34,7 @@ export default function Hero() {
           [78, 520],
           [48, 660],
         ].map(([cx, cy]) => (
-          <circle key={cy} cx={cx} cy={cy} r="5" fill="#FFD166" className="animate-pulseGlow" />
+          <circle key={cy} cx={cx} cy={cy} r="5" fill="#FFD166" className="motion-safe:animate-pulseGlow" />
         ))}
       </svg>
 
@@ -56,8 +56,8 @@ export default function Hero() {
             <Button href="/kits" variant="secondary">
               Explore Kits <ArrowRight size={16} />
             </Button>
-            <Button href="/#how-it-works" variant="ghost">
-              How it Works
+            <Button href="/kits" variant="ghost">
+              View all kits
             </Button>
           </div>
 

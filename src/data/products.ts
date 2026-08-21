@@ -16,7 +16,8 @@ export const products: Product[] = [
       'A beginner-friendly kit with sensors, a microcontroller, and a guided 10-lesson curriculum to build a line-following bot.',
     price: 2499,
     level: 'Beginner',
-    image: '/products/circuit-starter.png',
+    image:
+      'https://images.avishkaar.cc/products/Avishkaar_MRSK_5in1/Main_Carousel/1-hero-image.webp',
     tags: ['Robotics', 'Age 8+'],
     featured: true,
   },
@@ -28,7 +29,8 @@ export const products: Product[] = [
       'Camera module + edge AI board. Students train a simple vision model and deploy it on-device to detect objects.',
     price: 4999,
     level: 'Intermediate',
-    image: '/products/neural-vision.png',
+    image:
+      'https://images.avishkaar.cc/products/iot_starter_kit/ISK_NEW_IMAGE/Avishkaar.cc/Main+Carousel/01-hero-image.webp',
     tags: ['AI', 'Computer Vision'],
     featured: true,
   },
@@ -40,7 +42,8 @@ export const products: Product[] = [
       'Build and program three coordinating bots that communicate over Bluetooth — an intro to distributed systems.',
     price: 7999,
     level: 'Advanced',
-    image: '/products/swarm-builder.png',
+    image:
+      'https://images.avishkaar.cc/products/MRAK+2.0+KIT/Avishkaar.cc/Main+Carousel/01-hero+image-v2.webp',
     tags: ['Robotics', 'IoT'],
     featured: true,
   },
@@ -52,7 +55,8 @@ export const products: Product[] = [
       'A 4-DOF robotic arm kit with inverse-kinematics lessons — pick, place, and program real motion.',
     price: 5999,
     level: 'Intermediate',
-    image: '/products/arm-forge.png',
+    image:
+      'https://images.avishkaar.cc/products/hero_image/1-hero-image-abot-adv-avishkaar.cc.webp',
     tags: ['Robotics', 'Mechanics'],
   },
 ];

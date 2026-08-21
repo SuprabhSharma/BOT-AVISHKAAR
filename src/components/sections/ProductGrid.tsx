@@ -11,7 +11,7 @@ export default function ProductGrid({ limit, title = 'Robotics & AI Kits' }: Pro
   const list = limit ? products.slice(0, limit) : products;
 
   return (
-    <section id="kits" className="bg-white px-4 py-20 sm:px-8">
+    <section id="kits" className="content-auto bg-white px-4 py-20 sm:px-8">
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           eyebrow="Kits"

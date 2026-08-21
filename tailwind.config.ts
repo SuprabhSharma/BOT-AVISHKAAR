@@ -21,9 +21,9 @@ export default {
         spark: '#FFD166',
       },
       fontFamily: {
-        display: ['"Sora"', 'sans-serif'],
-        body: ['"Inter"', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'monospace'],
+        display: ['ui-sans-serif', 'system-ui', 'sans-serif'],
+        body: ['ui-sans-serif', 'system-ui', 'sans-serif'],
+        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
       },
       backgroundImage: {
         'circuit-grid':
@@ -40,8 +40,8 @@ export default {
         },
       },
       animation: {
-        pulseGlow: 'pulseGlow 2.4s ease-in-out infinite',
-        trace: 'traceMove 1.2s linear infinite',
+        pulseGlow: 'pulseGlow 4s ease-in-out infinite',
+        trace: 'traceMove 3.2s linear infinite',
       },
     },
   },
